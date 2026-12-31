@@ -28,6 +28,9 @@ Its main purpose is to help update the in-game squad files for EA SPORTS FC 27, 
 
 Run the updater when you want to refresh your game squads.
 
+Install it through Payload Manager and launch it.
+That's it! :)
+
 There is no need to keep it running all the time. Occasional use is sufficient.
 
 🎄 Version 1 — What’s New?
