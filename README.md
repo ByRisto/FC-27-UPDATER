@@ -28,7 +28,8 @@ Its main purpose is to help update the in-game squad files for EA SPORTS FC 27, 
 
 Run the updater when you want to refresh your game squads.
 
-Install it through Payload Manager and launch it.
+First, launch FC27, go to Settings on the main screen and select the Preferences tab. Then choose Save Squads and save it. Exit the game and launch the payload
+
 That's it! :)
 
 There is no need to keep it running all the time. Occasional use is sufficient.
